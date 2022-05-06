@@ -4,3 +4,6 @@ Welcome to the PipeCAD wiki!
 
 The style guide for Python is based on Guido’s naming convention recommendations.
 
+[https://namingconvention.org/python/](https://namingconvention.org/python/)
+
+[https://www.python.org/doc/essays/styleguide/](https://www.python.org/doc/essays/styleguide/)
